@@ -107,7 +107,7 @@ This enforces SMB3+ with signing and encryption, which is the most secure config
 ## Requirements
 
 - Lucee 7.x or later
-- Java 17 or later
+- Java 11 or later
 
 ## Technical Details
 
